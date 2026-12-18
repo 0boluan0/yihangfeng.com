@@ -1,6 +1,6 @@
 # yihangfeng.com
 
-The source for [yihangfeng.com](https://yihangfeng.com), the personal website of Yihang Feng. It presents research, software projects, education, and contact details on a single page.
+The source for [yihangfeng.com](https://yihangfeng.com), the personal website of Yihang Feng. It presents a short profile, research interests, selected projects, education and contact details on one page.
 
 ## Stack
 
@@ -20,14 +20,14 @@ Then open [http://localhost:8000](http://localhost:8000).
 
 ## Update content
 
-- Edit page copy, links, and section order in `index.html`. Sections are numbered 01–04 in both the section headings and the "On this page" list; keep them in sync.
+- Edit page copy and links in `index.html`. Keep the main navigation aligned with the section IDs. The university email appears twice. Keep both copies in sync and preserve the surrounding Cloudflare comments so the address is visible without JavaScript. The personal address uses the default Cloudflare protection.
 - Edit colors, spacing, typography, and responsive rules in `styles.css`.
 - Update the `<title>`, description, Open Graph tags, and JSON-LD in the `<head>` of `index.html` when the site's positioning changes.
 - Keep `sitemap.xml` in sync when adding public pages, and update its `<lastmod>`.
 
-## Add a research item or project
+## Update research interests and projects
 
-Copy an existing `<article class="entry">` block in the Research or Projects section of `index.html`. Replace the title, verified link, description, metadata line, and tags. The handwritten `<p class="entry-note">` is optional; only use it for a concrete fact. Do not add results or links that cannot be verified.
+Keep research interests in the `#research` section. For projects, copy an existing `<article>` in `#projects` and update the heading, metadata, description and any public links. Distinguish interests and exploratory questions from completed work. Verify links without signing in.
 
 ## Cache busting
 
